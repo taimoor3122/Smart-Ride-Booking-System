@@ -155,7 +155,3 @@ Working on this project has given me hands on practice in:
 - Add form validation and error handling on both the frontend and backend
 
 ---
-
-## License
-
-This repository is shared for educational and portfolio purposes. The code is original work and may be referenced with attribution to this repository.
